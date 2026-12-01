@@ -1,0 +1,66 @@
+Archivo: tests/valid/programa2.mpy
+
+Token List:
+   1: (IDENTIFIER, "calificacion")
+   2: (OPERATOR, "=")
+   3: (NUMBER_FLOAT, "87.5")
+   4: (NEWLINE, "\n")
+   5: (KEYWORD, "if")
+   6: (IDENTIFIER, "calificacion")
+   7: (OPERATOR, ">=")
+   8: (NUMBER_INT, "90")
+   9: (DELIMITER, ":")
+  10: (NEWLINE, "\n")
+  11: (INDENT, "4")
+  12: (KEYWORD, "print")
+  13: (DELIMITER, "(")
+  14: (STRING, '"Excelente"')
+  15: (DELIMITER, ")")
+  16: (NEWLINE, "\n")
+  17: (DEDENT, "0")
+  18: (KEYWORD, "elif")
+  19: (IDENTIFIER, "calificacion")
+  20: (OPERATOR, ">=")
+  21: (NUMBER_INT, "70")
+  22: (KEYWORD, "and")
+  23: (IDENTIFIER, "calificacion")
+  24: (OPERATOR, "<")
+  25: (NUMBER_INT, "90")
+  26: (DELIMITER, ":")
+  27: (NEWLINE, "\n")
+  28: (INDENT, "4")
+  29: (KEYWORD, "print")
+  30: (DELIMITER, "(")
+  31: (STRING, '"Aprobado"')
+  32: (DELIMITER, ")")
+  33: (NEWLINE, "\n")
+  34: (DEDENT, "0")
+  35: (KEYWORD, "else")
+  36: (DELIMITER, ":")
+  37: (NEWLINE, "\n")
+  38: (INDENT, "4")
+  39: (KEYWORD, "print")
+  40: (DELIMITER, "(")
+  41: (STRING, "'Reprobado'")
+  42: (DELIMITER, ")")
+  43: (NEWLINE, "\n")
+  44: (DEDENT, "0")
+  45: (EOF, "")
+
+No se encontraron errores léxicos.
+
+Resumen por categoría:
+  KEYWORD          7
+  IDENTIFIER       4
+  NUMBER_INT       3
+  NUMBER_FLOAT     1
+  STRING           3
+  OPERATOR         4
+  DELIMITER        9
+  NEWLINE          7
+  INDENT           3
+  DEDENT           3
+  EOF              1
+  TOTAL           45
+
+Tokens: 45   Errores léxicos: 0

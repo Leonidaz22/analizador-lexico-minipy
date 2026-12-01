@@ -1,0 +1,53 @@
+Archivo: tests/invalid/errores3.mpy
+
+Token List:
+   1: (IDENTIFIER, "a")
+   2: (OPERATOR, "=")
+   3: (NEWLINE, "\n")
+   4: (IDENTIFIER, "b")
+   5: (OPERATOR, "=")
+   6: (NEWLINE, "\n")
+   7: (IDENTIFIER, "c")
+   8: (OPERATOR, "=")
+   9: (NEWLINE, "\n")
+  10: (IDENTIFIER, "d")
+  11: (OPERATOR, "=")
+  12: (NEWLINE, "\n")
+  13: (IDENTIFIER, "mensaje")
+  14: (OPERATOR, "=")
+  15: (NEWLINE, "\n")
+  16: (KEYWORD, "print")
+  17: (DELIMITER, "(")
+  18: (STRING, "'ok'")
+  19: (DELIMITER, ")")
+  20: (NEWLINE, "\n")
+  21: (EOF, "")
+
+Error List:
+  Línea 2, Columna 5: [LEX04] Número flotante mal formado: '3.' necesita dígitos después del punto (3.0)
+    2 | a = 3.
+      |     ^^
+  Línea 3, Columna 5: [LEX04] Número flotante mal formado: '.5' necesita dígitos antes del punto (0.5)
+    3 | b = .5
+      |     ^^
+  Línea 4, Columna 5: [LEX05] Entero con ceros a la izquierda: '007' (escriba 7)
+    4 | c = 007
+      |     ^^^
+  Línea 5, Columna 5: [LEX04] Número flotante mal formado: '2.5kg' tiene letras pegadas al número
+    5 | d = 2.5kg
+      |     ^^^^^
+  Línea 6, Columna 11: [LEX06] Cadena sin cerrar: falta la comilla " de cierre
+    6 | mensaje = "hola mundo
+      |           ^^^^^^^^^^^
+
+Resumen por categoría:
+  KEYWORD          1
+  IDENTIFIER       5
+  STRING           1
+  OPERATOR         5
+  DELIMITER        2
+  NEWLINE          6
+  EOF              1
+  TOTAL           21
+
+Tokens: 21   Errores léxicos: 5

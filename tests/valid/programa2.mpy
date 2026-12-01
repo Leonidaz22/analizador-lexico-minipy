@@ -1,0 +1,8 @@
+# Programa 2: decisiones con if / elif / else
+calificacion = 87.5
+if calificacion >= 90:
+    print("Excelente")
+elif calificacion >= 70 and calificacion < 90:
+    print("Aprobado")
+else:
+    print('Reprobado')

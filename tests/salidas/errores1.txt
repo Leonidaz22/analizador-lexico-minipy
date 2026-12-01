@@ -1,0 +1,52 @@
+Archivo: tests/invalid/errores1.mpy
+
+Token List:
+   1: (IDENTIFIER, "x")
+   2: (OPERATOR, "=")
+   3: (NUMBER_INT, "10")
+   4: (NUMBER_INT, "2")
+   5: (NEWLINE, "\n")
+   6: (IDENTIFIER, "y")
+   7: (OPERATOR, "=")
+   8: (IDENTIFIER, "x")
+   9: (NUMBER_INT, "3")
+  10: (NEWLINE, "\n")
+  11: (IDENTIFIER, "z")
+  12: (OPERATOR, "=")
+  13: (IDENTIFIER, "x")
+  14: (IDENTIFIER, "y")
+  15: (NEWLINE, "\n")
+  16: (IDENTIFIER, "total")
+  17: (OPERATOR, "=")
+  18: (IDENTIFIER, "x")
+  19: (OPERATOR, "+")
+  20: (IDENTIFIER, "y")
+  21: (NEWLINE, "\n")
+  22: (EOF, "")
+
+Error List:
+  Línea 2, Columna 8: [LEX01] Símbolo desconocido: '$' no pertenece al lenguaje
+    2 | x = 10 $ 2
+      |        ^
+  Línea 3, Columna 7: [LEX01] Símbolo desconocido: '?' no pertenece al lenguaje
+    3 | y = x ? 3
+      |       ^
+  Línea 4, Columna 7: [LEX01] Símbolo desconocido: '!' no pertenece al lenguaje
+    4 | z = x ! y
+      |       ^
+  Línea 5, Columna 9: [LEX01] Símbolo desconocido: '{' no pertenece al lenguaje
+    5 | total = { x + y }
+      |         ^
+  Línea 5, Columna 17: [LEX01] Símbolo desconocido: '}' no pertenece al lenguaje
+    5 | total = { x + y }
+      |                 ^
+
+Resumen por categoría:
+  IDENTIFIER       9
+  NUMBER_INT       3
+  OPERATOR         5
+  NEWLINE          4
+  EOF              1
+  TOTAL           22
+
+Tokens: 22   Errores léxicos: 5

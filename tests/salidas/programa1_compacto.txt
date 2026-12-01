@@ -1,0 +1,43 @@
+Archivo: tests/valid/programa1.mpy
+
+Token List:
+   1: (IDENTIFIER, "x")
+   2: (OPERATOR, "=")
+   3: (NUMBER_INT, "5")
+   4: (IDENTIFIER, "y")
+   5: (OPERATOR, "=")
+   6: (IDENTIFIER, "x")
+   7: (OPERATOR, "+")
+   8: (NUMBER_INT, "3")
+   9: (OPERATOR, "*")
+  10: (NUMBER_INT, "2")
+  11: (IDENTIFIER, "promedio")
+  12: (OPERATOR, "=")
+  13: (DELIMITER, "(")
+  14: (IDENTIFIER, "x")
+  15: (OPERATOR, "+")
+  16: (IDENTIFIER, "y")
+  17: (DELIMITER, ")")
+  18: (OPERATOR, "/")
+  19: (NUMBER_FLOAT, "2.0")
+  20: (KEYWORD, "print")
+  21: (DELIMITER, "(")
+  22: (DELIMITER, "(")
+  23: (IDENTIFIER, "y")
+  24: (OPERATOR, "-")
+  25: (NUMBER_INT, "1")
+  26: (DELIMITER, ")")
+  27: (OPERATOR, "//")
+  28: (NUMBER_INT, "2")
+  29: (DELIMITER, ")")
+  30: (KEYWORD, "print")
+  31: (DELIMITER, "(")
+  32: (OPERATOR, "-")
+  33: (NUMBER_INT, "7")
+  34: (DELIMITER, ",")
+  35: (IDENTIFIER, "promedio")
+  36: (DELIMITER, ")")
+
+No se encontraron errores léxicos.
+
+Tokens: 36   Errores léxicos: 0

@@ -1,0 +1,50 @@
+Archivo: tests/invalid/errores2.mpy
+
+Token List:
+   1: (OPERATOR, "=")
+   2: (NUMBER_INT, "5")
+   3: (NEWLINE, "\n")
+   4: (OPERATOR, "=")
+   5: (NUMBER_INT, "1")
+   6: (NEWLINE, "\n")
+   7: (OPERATOR, "=")
+   8: (NUMBER_INT, "2026")
+   9: (NEWLINE, "\n")
+  10: (IDENTIFIER, "mi")
+  11: (OPERATOR, "-")
+  12: (IDENTIFIER, "var")
+  13: (OPERATOR, "=")
+  14: (NUMBER_INT, "3")
+  15: (NEWLINE, "\n")
+  16: (OPERATOR, "=")
+  17: (NUMBER_INT, "9")
+  18: (NEWLINE, "\n")
+  19: (IDENTIFIER, "variable1")
+  20: (OPERATOR, "=")
+  21: (NUMBER_INT, "4")
+  22: (NEWLINE, "\n")
+  23: (EOF, "")
+
+Error List:
+  Línea 2, Columna 1: [LEX02] Identificador inválido: '123abc' no puede comenzar con un dígito
+    2 | 123abc = 5
+      | ^^^^^^
+  Línea 3, Columna 1: [LEX03] Identificador inválido: '@var' no puede comenzar con el carácter '@'
+    3 | @var = 1
+      | ^^^^
+  Línea 4, Columna 1: [LEX03] Identificador inválido: 'año' no puede contener el carácter 'ñ'
+    4 | año = 2026
+      | ^^^
+  Línea 6, Columna 1: [LEX03] Identificador inválido: 'precio$' no puede contener el carácter '$'
+    6 | precio$ = 9
+      | ^^^^^^^
+
+Resumen por categoría:
+  IDENTIFIER       3
+  NUMBER_INT       6
+  OPERATOR         7
+  NEWLINE          6
+  EOF              1
+  TOTAL           23
+
+Tokens: 23   Errores léxicos: 4

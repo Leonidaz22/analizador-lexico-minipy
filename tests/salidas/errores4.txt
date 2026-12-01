@@ -1,0 +1,89 @@
+Archivo: tests/invalid/errores4.mpy
+
+Token List:
+   1: (IDENTIFIER, "x")
+   2: (OPERATOR, "=")
+   3: (NUMBER_INT, "1")
+   4: (NEWLINE, "\n")
+   5: (KEYWORD, "if")
+   6: (IDENTIFIER, "x")
+   7: (OPERATOR, ">")
+   8: (NUMBER_INT, "0")
+   9: (DELIMITER, ":")
+  10: (NEWLINE, "\n")
+  11: (INDENT, "4")
+  12: (KEYWORD, "print")
+  13: (DELIMITER, "(")
+  14: (IDENTIFIER, "x")
+  15: (DELIMITER, ")")
+  16: (NEWLINE, "\n")
+  17: (DEDENT, "0")
+  18: (KEYWORD, "while")
+  19: (IDENTIFIER, "x")
+  20: (OPERATOR, "<")
+  21: (NUMBER_INT, "5")
+  22: (DELIMITER, ":")
+  23: (NEWLINE, "\n")
+  24: (INDENT, "3")
+  25: (IDENTIFIER, "x")
+  26: (OPERATOR, "=")
+  27: (IDENTIFIER, "x")
+  28: (OPERATOR, "+")
+  29: (NUMBER_INT, "1")
+  30: (NEWLINE, "\n")
+  31: (DEDENT, "0")
+  32: (KEYWORD, "if")
+  33: (IDENTIFIER, "x")
+  34: (OPERATOR, "==")
+  35: (NUMBER_INT, "5")
+  36: (DELIMITER, ":")
+  37: (NEWLINE, "\n")
+  38: (INDENT, "8")
+  39: (KEYWORD, "print")
+  40: (DELIMITER, "(")
+  41: (IDENTIFIER, "x")
+  42: (DELIMITER, ")")
+  43: (NEWLINE, "\n")
+  44: (DEDENT, "0")
+  45: (KEYWORD, "print")
+  46: (DELIMITER, "(")
+  47: (NUMBER_INT, "1")
+  48: (DELIMITER, ")")
+  49: (NEWLINE, "\n")
+  50: (IDENTIFIER, "lista")
+  51: (OPERATOR, "=")
+  52: (DELIMITER, "[")
+  53: (NUMBER_INT, "1")
+  54: (DELIMITER, ",")
+  55: (NUMBER_INT, "2")
+  56: (DELIMITER, ",")
+  57: (NEWLINE, "\n")
+  58: (EOF, "")
+
+Error List:
+  Línea 4, Columna 1: [LEX07] Tabulador en la sangría: use espacios para sangrar, no tabuladores
+    4 |  print(x)
+      | ^
+  Línea 6, Columna 1: [LEX08] Sangría que no es múltiplo de 4: la línea tiene 3 espacios
+    6 |    x = x + 1
+      | ^^^
+  Línea 9, Columna 1: [LEX09] Sangría inconsistente: 4 espacios no coincide con ningún bloque anterior (se esperaba 0)
+    9 |     print(1)
+      | ^^^^
+  Línea 10, Columna 9: [LEX10] Fin de archivo con paréntesis abierto: '[' de la línea 10 nunca se cerró
+   10 | lista = [1, 2,
+      |         ^
+
+Resumen por categoría:
+  KEYWORD          6
+  IDENTIFIER       9
+  NUMBER_INT       8
+  OPERATOR         7
+  DELIMITER       12
+  NEWLINE          9
+  INDENT           3
+  DEDENT           3
+  EOF              1
+  TOTAL           58
+
+Tokens: 58   Errores léxicos: 4

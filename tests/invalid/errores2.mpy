@@ -1,0 +1,7 @@
+# Errores 2: identificadores inválidos
+123abc = 5
+@var = 1
+año = 2026
+mi-var = 3
+precio$ = 9
+variable1 = 4

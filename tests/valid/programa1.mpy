@@ -1,0 +1,6 @@
+# Programa 1: expresiones aritméticas y print
+x = 5
+y = x + 3 * 2
+promedio = (x + y) / 2.0
+print((y - 1) // 2)
+print(-7, promedio)

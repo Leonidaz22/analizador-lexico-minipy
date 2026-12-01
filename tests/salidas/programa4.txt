@@ -1,0 +1,90 @@
+Archivo: tests/valid/programa4.mpy
+
+Token List:
+   1: (KEYWORD, "def")
+   2: (IDENTIFIER, "factorial")
+   3: (DELIMITER, "(")
+   4: (IDENTIFIER, "n")
+   5: (DELIMITER, ")")
+   6: (DELIMITER, ":")
+   7: (NEWLINE, "\n")
+   8: (INDENT, "4")
+   9: (IDENTIFIER, "resultado")
+  10: (OPERATOR, "=")
+  11: (NUMBER_INT, "1")
+  12: (NEWLINE, "\n")
+  13: (KEYWORD, "while")
+  14: (IDENTIFIER, "n")
+  15: (OPERATOR, ">")
+  16: (NUMBER_INT, "1")
+  17: (DELIMITER, ":")
+  18: (NEWLINE, "\n")
+  19: (INDENT, "8")
+  20: (IDENTIFIER, "resultado")
+  21: (OPERATOR, "=")
+  22: (IDENTIFIER, "resultado")
+  23: (OPERATOR, "*")
+  24: (IDENTIFIER, "n")
+  25: (NEWLINE, "\n")
+  26: (IDENTIFIER, "n")
+  27: (OPERATOR, "-=")
+  28: (NUMBER_INT, "1")
+  29: (NEWLINE, "\n")
+  30: (DEDENT, "4")
+  31: (KEYWORD, "return")
+  32: (IDENTIFIER, "resultado")
+  33: (NEWLINE, "\n")
+  34: (DEDENT, "0")
+  35: (IDENTIFIER, "valores")
+  36: (OPERATOR, "=")
+  37: (DELIMITER, "[")
+  38: (NUMBER_INT, "1")
+  39: (DELIMITER, ",")
+  40: (NUMBER_INT, "2")
+  41: (DELIMITER, ",")
+  42: (NUMBER_INT, "3")
+  43: (DELIMITER, ",")
+  44: (NUMBER_INT, "4")
+  45: (DELIMITER, "]")
+  46: (NEWLINE, "\n")
+  47: (KEYWORD, "if")
+  48: (KEYWORD, "not")
+  49: (KEYWORD, "False")
+  50: (DELIMITER, ":")
+  51: (NEWLINE, "\n")
+  52: (INDENT, "4")
+  53: (KEYWORD, "print")
+  54: (DELIMITER, "(")
+  55: (IDENTIFIER, "factorial")
+  56: (DELIMITER, "(")
+  57: (NUMBER_INT, "5")
+  58: (DELIMITER, ")")
+  59: (DELIMITER, ",")
+  60: (IDENTIFIER, "valores")
+  61: (DELIMITER, "[")
+  62: (NUMBER_INT, "0")
+  63: (DELIMITER, "]")
+  64: (OPERATOR, "**")
+  65: (NUMBER_INT, "2")
+  66: (OPERATOR, "%")
+  67: (NUMBER_INT, "3")
+  68: (DELIMITER, ")")
+  69: (NEWLINE, "\n")
+  70: (DEDENT, "0")
+  71: (EOF, "")
+
+No se encontraron errores léxicos.
+
+Resumen por categoría:
+  KEYWORD          7
+  IDENTIFIER      12
+  NUMBER_INT      11
+  OPERATOR         8
+  DELIMITER       17
+  NEWLINE          9
+  INDENT           3
+  DEDENT           3
+  EOF              1
+  TOTAL           71
+
+Tokens: 71   Errores léxicos: 0

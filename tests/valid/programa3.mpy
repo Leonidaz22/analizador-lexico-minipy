@@ -1,0 +1,7 @@
+# Programa 3: suma de 1 a 10 con while
+i = 1
+suma = 0
+while i <= 10:
+    suma += i    # acumulador
+    i = i + 1
+print("Suma:", suma)

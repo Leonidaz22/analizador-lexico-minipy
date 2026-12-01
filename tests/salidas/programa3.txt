@@ -1,0 +1,54 @@
+Archivo: tests/valid/programa3.mpy
+
+Token List:
+   1: (IDENTIFIER, "i")
+   2: (OPERATOR, "=")
+   3: (NUMBER_INT, "1")
+   4: (NEWLINE, "\n")
+   5: (IDENTIFIER, "suma")
+   6: (OPERATOR, "=")
+   7: (NUMBER_INT, "0")
+   8: (NEWLINE, "\n")
+   9: (KEYWORD, "while")
+  10: (IDENTIFIER, "i")
+  11: (OPERATOR, "<=")
+  12: (NUMBER_INT, "10")
+  13: (DELIMITER, ":")
+  14: (NEWLINE, "\n")
+  15: (INDENT, "4")
+  16: (IDENTIFIER, "suma")
+  17: (OPERATOR, "+=")
+  18: (IDENTIFIER, "i")
+  19: (NEWLINE, "\n")
+  20: (IDENTIFIER, "i")
+  21: (OPERATOR, "=")
+  22: (IDENTIFIER, "i")
+  23: (OPERATOR, "+")
+  24: (NUMBER_INT, "1")
+  25: (NEWLINE, "\n")
+  26: (DEDENT, "0")
+  27: (KEYWORD, "print")
+  28: (DELIMITER, "(")
+  29: (STRING, '"Suma:"')
+  30: (DELIMITER, ",")
+  31: (IDENTIFIER, "suma")
+  32: (DELIMITER, ")")
+  33: (NEWLINE, "\n")
+  34: (EOF, "")
+
+No se encontraron errores léxicos.
+
+Resumen por categoría:
+  KEYWORD          2
+  IDENTIFIER       8
+  NUMBER_INT       4
+  STRING           1
+  OPERATOR         6
+  DELIMITER        4
+  NEWLINE          6
+  INDENT           1
+  DEDENT           1
+  EOF              1
+  TOTAL           34
+
+Tokens: 34   Errores léxicos: 0

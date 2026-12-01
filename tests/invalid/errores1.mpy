@@ -1,0 +1,5 @@
+# Errores 1: símbolos desconocidos
+x = 10 $ 2
+y = x ? 3
+z = x ! y
+total = { x + y }

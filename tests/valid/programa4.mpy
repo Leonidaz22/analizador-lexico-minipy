@@ -1,0 +1,12 @@
+# Programa 4: función factorial, bloques anidados y lista multilínea
+def factorial(n):
+    resultado = 1
+    while n > 1:
+        resultado = resultado * n
+        n -= 1
+    return resultado
+
+valores = [1, 2,
+           3, 4]
+if not False:
+    print(factorial(5), valores[0] ** 2 % 3)
